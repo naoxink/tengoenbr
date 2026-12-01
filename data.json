@@ -6985,5 +6985,66 @@
         "rating": null,
         "date_rated": null,
         "format": "br"
+    },
+    {
+        "id": "tt1685401",
+        "title": "Apocalipsis en el instituto",
+        "original_title": "学園黙示録 HIGHSCHOOL OF THE DEAD",
+        "url": "https://www.imdb.com/title/tt1685401/",
+        "type": "Serie",
+        "genres": [
+            "Animación",
+            "Acción",
+            "Aventura",
+            "Drama",
+            "Ciencia ficción",
+            "Fantasía"
+        ],
+        "created": "2026-11-30",
+        "store": "ECI",
+        "price": 35.0,
+        "gift": false,
+        "rating": null,
+        "date_rated": null,
+        "format": "br"
+    },
+    {
+        "id": "tt5799076",
+        "title": "HIGHSCHOOL OF THE DEAD OVA",
+        "original_title": "学園黙示録 HIGHSCHOOL OF THE DEAD ドリフターズ・オブ・ザ・デッド",
+        "url": "https://www.imdb.com/title/tt5799076/",
+        "type": "Película",
+        "genres": [
+            "Comedia",
+            "Animación",
+            "Aventura",
+            "Terror"
+        ],
+        "created": "2026-11-30",
+        "store": "ECI",
+        "price": 0.0,
+        "gift": false,
+        "rating": null,
+        "date_rated": null,
+        "format": "br"
+    },
+    {
+        "id": "tt28996126",
+        "title": "Nadie 2",
+        "original_title": "Nobody 2",
+        "url": "https://www.imdb.com/title/tt28996126/",
+        "type": "Película",
+        "genres": [
+            "Acción",
+            "Suspense",
+            "Crimen"
+        ],
+        "created": "2026-11-30",
+        "store": "ECI",
+        "price": 10.95,
+        "gift": false,
+        "rating": null,
+        "date_rated": null,
+        "format": "br"
     }
 ]
