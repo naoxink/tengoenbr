@@ -7046,5 +7046,24 @@
         "rating": null,
         "date_rated": null,
         "format": "br"
+    },
+    {
+        "id": "tt17024450",
+        "title": "The Equalizer 3",
+        "original_title": null,
+        "url": "https://www.imdb.com/title/tt17024450/",
+        "type": "Película",
+        "genres": [
+            "Acción",
+            "Suspense",
+            "Crimen"
+        ],
+        "created": "2026-12-05",
+        "store": "ECI",
+        "price": 9.95,
+        "gift": false,
+        "rating": null,
+        "date_rated": null,
+        "format": "br"
     }
 ]
