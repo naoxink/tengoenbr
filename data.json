@@ -6945,8 +6945,8 @@
         "store": "ECI",
         "price": 21.99,
         "gift": false,
-        "rating": null,
-        "date_rated": null,
+        "rating": 7,
+        "date_rated": "2026-11-11",
         "format": "br"
     },
     {
